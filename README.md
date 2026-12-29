@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة py3_validate_email للغة APL
 
 مكتبة validate_email للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `validate_email`.
